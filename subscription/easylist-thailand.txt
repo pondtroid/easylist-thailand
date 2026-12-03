@@ -269,8 +269,8 @@ manga168.com###ads_fox_bottom
 animeyuzu.com##.code-block-1.code-block
 animeyuzu.com##.animekimi-banner
 
-! animegojo.com
-animegojo.com##.bannerrow
+! animegojos.com
+animegojos.com##.bannerrow
 
 ! reborntrans.com
 reborntrans.com##.wbnn
