@@ -136,10 +136,6 @@ anime-lunla.com##div.r300x250
 ! anime-ox.com
 anime-ox.com##div.container:nth-of-type(1)
 
-gg-animes.com###ads_04
-gg-animes.com##center
-gg-animes.com##div.container_ads
-
 
 
 
