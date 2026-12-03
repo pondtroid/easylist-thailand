@@ -136,7 +136,8 @@ anime-lunla.com##div.r300x250
 ! anime-ox.com
 anime-ox.com##div.container:nth-of-type(1)
 
-gg-animes.com##header[data-rocket-location-hash] > div[data-rocket-location-hash] > div
+gg-animes.com###masthead
+
 
 
 
