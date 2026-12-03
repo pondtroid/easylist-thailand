@@ -210,6 +210,12 @@ toonzaa.com##center center a
 ! gg-anime.com
 www.gg-anime.com###nav-wrapper > a[target="_blank"]
 
+
+
+gg-animes.com###ads_04
+gg-animes.com##center
+gg-animes.com##div.container_ads
+
 ! king-anime.com
 www.king-anime.com###spc
 
