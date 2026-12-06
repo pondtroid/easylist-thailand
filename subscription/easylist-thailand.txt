@@ -352,6 +352,9 @@ animeruka.com##div#box-footer-fix
 animeruka.com##div#box-side-l
 animeruka.com##div#box-side-r
 animeruka.com##img.animeruka-banner
+animeruka.com##a[href][target][rel]
+
+
 
 ! Annoyance
 /plugin-pdpa/$domain=khaosod.co.th|khaosodenglish.com|matichon.co.th|matichon*.com|prachachat.net|sentangsedtee.com|silpa-mag.com|technologychaoban.com
