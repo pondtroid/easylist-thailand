@@ -355,6 +355,10 @@ animeruka.com##img.animeruka-banner
 animeruka.com##a[href][target][rel]
 
 
+hit-anime.com##div.watch-bnn > a > img.img-fluid.perfmatters-lazy.entered.pmloaded
+
+
+
 
 ! Annoyance
 /plugin-pdpa/$domain=khaosod.co.th|khaosodenglish.com|matichon.co.th|matichon*.com|prachachat.net|sentangsedtee.com|silpa-mag.com|technologychaoban.com
